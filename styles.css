@@ -34,12 +34,13 @@ h1 {
 
 h2 {
     margin-top: 10px;
-    margin-bottom: 10px;
+    margin-bottom: -1px;
 }
 
 p {
     margin-top: 1px;
     margin-bottom: 6px;
+    font-family: Indie Flower;
 }
 
 a {
@@ -54,10 +55,6 @@ a:hover {
 
 .small {
     font-size: small;
-}
-
-div {
-    margin-top: 10px;
 }
 
 iframe {
