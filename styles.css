@@ -21,6 +21,12 @@ body {
     background-image: linear-gradient(to bottom, #d7a2c1, #d7a2a9);
     background-color: #d7a2c1;
     font-family: Coming Soon;
+    margin: 0;
+}
+
+main {
+   background-color: transparent;
+    margin-left: 20px;
 }
 
 h1, h2, p {
@@ -59,8 +65,19 @@ a:hover {
 
 iframe {
     border-radius: 5px;
+    margin-top: 30px;
 }
 
 .video {
     border-radius: 10px;
+}
+
+footer {
+    background-color: #bf6a89;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    padding-top: 3px;
+    font-size: small;
 }
