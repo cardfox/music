@@ -1,9 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Coming+Soon&display=swap');
+
 * {
     box-sizing: border-box;
 }
 
+.indie-flower-regular {
+  font-family: "Indie Flower", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.coming-soon-regular {
+  font-family: "Coming Soon", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
 body {
     background-color: #d7a2c1;
+    font-family: Coming Soon;
 }
 
 h1, h2, p {
@@ -21,14 +37,24 @@ h2 {
 }
 
 p {
-    margin-top: 3px;
-    margin-bottom: 5px;
+    margin-top: 1px;
+    margin-bottom: 6px;
 }
 
 a {
     color: #a91c59;
+    margin-top: 1px;
+    margin-bottom: 20px;
 }
 
 a:hover {
     color: #cb56c3;
+}
+
+.small {
+    font-size: small;
+}
+
+div {
+    margin-top: 10px;
 }
