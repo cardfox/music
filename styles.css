@@ -18,6 +18,7 @@
 }
 
 body {
+    background-image: linear-gradient(to bottom, #d7a2c1, #d7a2a9);
     background-color: #d7a2c1;
     font-family: Coming Soon;
 }
@@ -57,4 +58,12 @@ a:hover {
 
 div {
     margin-top: 10px;
+}
+
+iframe {
+    border-radius: 5px;
+}
+
+.video {
+    border-radius: 10px;
 }
